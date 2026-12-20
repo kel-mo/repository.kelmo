@@ -92,9 +92,9 @@ v0.3.9
     </assets>
   </extension>
 </addon>
-<addon id="plugin.video.frigate" name="Frigate" version="0.1.1" provider-name="kel-mo">
+<addon id="plugin.video.frigate" name="Frigate" version="0.1.2" provider-name="kel-mo">
   <requires>
-    <import addon="xbmc.python" version="3.1.0"/>
+    <import addon="xbmc.python" version="3.1.1"/>
   </requires>
   <extension point="xbmc.python.pluginsource" library="default.py">
     <provides>video</provides>
@@ -108,7 +108,10 @@ v0.3.9
     <license>GPL-2.0-or-later</license>
     <source>https://github.com/kel-mo/plugin.video.frigate</source>
     <website>https://frigate.video</website>
-    <news>v0.1.1
+    <news>v0.1.2
+- Needs a Kodi 22 newer than RC1, with Python API 3.1.1
+- The add-on writes to Kodi's log only with debug logging on
+v0.1.1
 - Live view always plays through the Frigate address with your sign-in. The RTSP and HLS choices, which needed extra open ports and asked for no sign-in, are gone
 v0.1.0
 - First release: live view, Birdseye and review clips</news>
