@@ -101,7 +101,7 @@ v0.3.11
     </assets>
   </extension>
 </addon>
-<addon id="plugin.video.frigate" name="Frigate" version="0.1.2" provider-name="kel-mo">
+<addon id="plugin.video.frigate" name="Frigate" version="0.1.3" provider-name="kel-mo">
   <requires>
     <import addon="xbmc.python" version="3.1.1"/>
   </requires>
@@ -112,12 +112,14 @@ v0.3.11
   <extension point="xbmc.addon.metadata">
     <summary lang="en_GB">Watch your Frigate cameras in Kodi</summary>
     <description lang="en_GB">Watch the cameras of a self-hosted Frigate NVR live, and play back the clips of its recent review items. View only: nothing is changed on the server.</description>
-    <disclaimer lang="en_GB">Requires a Frigate server (0.14 or newer) that you own or have an account on. Not affiliated with the Frigate project.</disclaimer>
+    <disclaimer lang="en_GB">Requires a Frigate server (0.18.4 or newer) that you own or have an account on. Not affiliated with the Frigate project.</disclaimer>
     <platform>all</platform>
     <license>GPL-2.0-or-later</license>
     <source>https://github.com/kel-mo/plugin.video.frigate</source>
     <website>https://frigate.video</website>
-    <news>v0.1.2
+    <news>v0.1.3
+- Needs Frigate 0.18.4 or newer, which fixes a serious security hole. Update your Frigate server first
+v0.1.2
 - Needs a Kodi 22 newer than RC1, with Python API 3.1.1
 - The add-on writes to Kodi's log only with debug logging on
 v0.1.1
