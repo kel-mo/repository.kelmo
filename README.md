@@ -1,7 +1,6 @@
 # repository.kelmo
 
-Kodi add-on repository for kel-mo's add-ons (RomM Player, Immich, Surveil with Frigate and a fork of Kai Sommerfeld's Home Assistant
-Dashboard), served from GitHub Pages at
+Kodi add-on repository for kel-mo's add-ons (RomM Player, Immich and Surveil with Frigate), served from GitHub Pages at
 <https://kel-mo.github.io/repository.kelmo/>.
 
 ## Layout
@@ -37,8 +36,6 @@ To change the repository add-on, edit `repository.kelmo/addon.xml`, bump its ver
      (`script.module.pyqrcode`) from the official repository.
    - Immich: *Picture add-ons → Immich → Install*.
    - Surveil with Frigate: *Video add-ons → Surveil with Frigate → Install*.
-   - Home Assistant Dashboard: *Program add-ons → Home Assistant Dashboard → Install*. It keeps
-     upstream's id, `script.homeassistant`, so an installed copy updates to this fork.
 
 ## One-time GitHub setup
 
